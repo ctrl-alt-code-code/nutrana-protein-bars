@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/nutrana-website/static/css/main.c26dd869.css",
-    "main.js": "/nutrana-website/static/js/main.e2fa7543.js",
-    "static/media/protein-bar1.jpg": "/nutrana-website/static/media/protein-bar1.64d7da9dfd33defe285c.jpg",
-    "static/media/protein-bar2.jpg": "/nutrana-website/static/media/protein-bar2.64d7da9dfd33defe285c.jpg",
-    "static/media/protein-bar3.jpg": "/nutrana-website/static/media/protein-bar3.64d7da9dfd33defe285c.jpg",
-    "static/media/background.jpg": "/nutrana-website/static/media/background.58b852a79d4ba7138695.jpg",
-    "index.html": "/nutrana-website/index.html",
-    "main.c26dd869.css.map": "/nutrana-website/static/css/main.c26dd869.css.map",
-    "main.e2fa7543.js.map": "/nutrana-website/static/js/main.e2fa7543.js.map"
+    "main.css": "/nutrana-protein-bars/static/css/main.c26dd869.css",
+    "main.js": "/nutrana-protein-bars/static/js/main.c55af51b.js",
+    "static/media/protein-bar1.jpg": "/nutrana-protein-bars/static/media/protein-bar1.64d7da9dfd33defe285c.jpg",
+    "static/media/protein-bar2.jpg": "/nutrana-protein-bars/static/media/protein-bar2.64d7da9dfd33defe285c.jpg",
+    "static/media/protein-bar3.jpg": "/nutrana-protein-bars/static/media/protein-bar3.64d7da9dfd33defe285c.jpg",
+    "static/media/background.jpg": "/nutrana-protein-bars/static/media/background.58b852a79d4ba7138695.jpg",
+    "index.html": "/nutrana-protein-bars/index.html",
+    "main.c26dd869.css.map": "/nutrana-protein-bars/static/css/main.c26dd869.css.map",
+    "main.c55af51b.js.map": "/nutrana-protein-bars/static/js/main.c55af51b.js.map"
   },
   "entrypoints": [
     "static/css/main.c26dd869.css",
-    "static/js/main.e2fa7543.js"
+    "static/js/main.c55af51b.js"
   ]
 }
