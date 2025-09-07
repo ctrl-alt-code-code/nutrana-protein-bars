@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* Card hover */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+}
+
+/* Button hover */
+.btn-hover-scale {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.btn-hover-scale:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Navbar hover underline */
+.nav-hover-underline li:hover {
+  text-decoration: underline;
+}
+
+/* Instagram icon spacing */
+.insta-icon {
+  vertical-align: middle;
+  margin-right: 0.5rem;
+}
